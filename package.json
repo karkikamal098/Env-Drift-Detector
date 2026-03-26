@@ -1,0 +1,30 @@
+{
+  "name": "envdiff",
+  "version": "0.1.0",
+  "description": "Detect .env drift across environments before it breaks deploys",
+  "type": "module",
+  "bin": {
+    "envdiff": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "keywords": [
+    "env",
+    "dotenv",
+    "environment",
+    "diff",
+    "ci",
+    "devops",
+    "config"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourname/envdiff"
+  }
+}
